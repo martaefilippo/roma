@@ -1,0 +1,154 @@
+{
+  "_istruzioni": "Contenuti della landing page. Le sezioni compaiono nell'ordine di questa lista. ##### = dato ancora da inserire. Ogni sezione può avere 'font_titolo' (Agbalumo, Yuji Boku, Nunito Sans) e 'sfondo' (crema, azzurro, cielo, notte, foto).",
+  "evento": {
+    "sposa": "Marta",
+    "sposo": "Filippo",
+    "data": "2027-09-18",
+    "ora": "#####",
+    "data_estesa": "Sabato 18 settembre 2027",
+    "luogo_breve": "Roma",
+    "menu": false,
+    "titolo_pagina": "Marta e Filippo",
+    "dominio": "martaefilippo.it"
+  },
+  "sezioni": [
+    {
+      "id": "invito",
+      "tipo": "intro",
+      "menu": "",
+      "sfondo": "crema",
+      "font_titolo": "Yuji Boku",
+      "foto": "",
+      "foto_alt": "Marta e Filippo",
+      "foto_orientamento": "verticale",
+      "frase": "vi invitano al loro matrimonio",
+      "testo": "",
+      "countdown": false
+    },
+    {
+      "id": "location",
+      "tipo": "location",
+      "menu": "Location",
+      "sfondo": "crema",
+      "foto": "",
+      "foto_alt": "Roma",
+      "titolo": "",
+      "sottotitolo": "",
+      "pulsante": "",
+      "mappa_url": ""
+    },
+    {
+      "id": "programma",
+      "tipo": "programma",
+      "menu": "Programma",
+      "sfondo": "crema",
+      "titolo": "Programma del matrimonio",
+      "voci": [
+        {
+          "ora": "#####",
+          "titolo": "#####",
+          "testo": ""
+        },
+        {
+          "ora": "#####",
+          "titolo": "#####",
+          "testo": ""
+        },
+        {
+          "ora": "#####",
+          "titolo": "#####",
+          "testo": ""
+        },
+        {
+          "ora": "#####",
+          "titolo": "#####",
+          "testo": ""
+        }
+      ],
+      "consigli_titolo": "Consigli per la cerimonia",
+      "consigli": [
+        "#####",
+        "#####"
+      ],
+      "testo": "#####",
+      "pulsante": "Apri in Google Maps",
+      "mappa_url": "#####"
+    },
+    {
+      "id": "rsvp",
+      "tipo": "rsvp",
+      "menu": "Conferma",
+      "sfondo": "cielo",
+      "titolo": "Conferma la tua presenza",
+      "testo": "Inserisci nome e cognome: troverai un piccolo questionario per confermare la tua presenza a Roma!",
+      "scadenza": "#####",
+      "pulsante": "Vai alla conferma",
+      "link": "accedi.html",
+      "prenotazioni_titolo": "",
+      "prenotazioni_testo": ""
+    },
+    {
+      "id": "weekend",
+      "tipo": "weekend",
+      "menu": "Fine settimana",
+      "sfondo": "notte",
+      "titolo": "Programma del fine settimana",
+      "testo": "",
+      "giorni": [
+        {
+          "giorno": "#####",
+          "voci": [
+            "#####"
+          ]
+        },
+        {
+          "giorno": "Sabato 18 settembre",
+          "voci": [
+            "Matrimonio!!!!"
+          ]
+        },
+        {
+          "giorno": "#####",
+          "voci": [
+            "#####"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "regalo",
+      "tipo": "regalo",
+      "menu": "Regalo",
+      "sfondo": "azzurro",
+      "titolo": "Regalo",
+      "testo": "#####",
+      "intestatario": "Filippo Russomando & Marta Giannetti",
+      "iban": "IT89 T036 6901 6008 1788 6466 950",
+      "link": [
+        {
+          "etichetta": "#####",
+          "url": "#####"
+        },
+        {
+          "etichetta": "Medici Senza Frontiere",
+          "url": "https://www.medicisenzafrontiere.it/chi-siamo/"
+        }
+      ]
+    },
+    {
+      "id": "saluto",
+      "tipo": "saluto",
+      "menu": "",
+      "sfondo": "crema",
+      "font_titolo": "Yuji Boku",
+      "foto": "",
+      "foto_alt": "Marta e Filippo",
+      "foto_orientamento": "verticale",
+      "titolo": "A presto",
+      "testo": "Vi vogliamo bene!!"
+    }
+  ],
+  "piede": {
+    "testo": "18 settembre 2027 · Roma"
+  }
+}
