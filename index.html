@@ -41,7 +41,8 @@ body { background: var(--crema); color: var(--testo); font-family: var(--font-in
 .invito { font-size: clamp(1.5rem, 2.6vw, 2.3rem); color: var(--rosso); line-height: 1.2; margin: 0; }
 .nomi { font-family: var(--font-nomi); font-weight: 400; font-size: clamp(3.4rem, 8.5vw, 8rem); line-height: 1; color: var(--pesca); margin: 0; }
 .nomi .e { color: var(--rosso); font-size: .55em; }
-.filo { width: 4.5rem; height: 3px; border-radius: 3px; background: var(--oro); margin-top: .8rem; }
+.data { font-size: clamp(1.05rem, 1.6vw, 1.4rem); letter-spacing: .08em; text-transform: uppercase; color: var(--blu); margin: 0; }
+.luogo { font-size: clamp(1.7rem, 3vw, 2.8rem); color: var(--blu); line-height: 1.1; margin: -.6rem 0 0; }
 
 @media (max-width: 760px) {
   .pagina { grid-template-columns: 1fr; min-height: 0; }
@@ -50,6 +51,7 @@ body { background: var(--crema); color: var(--testo); font-family: var(--font-in
   .testo > * { max-width: 100%; overflow-wrap: anywhere; }
   .nomi { font-size: clamp(3rem, 14vw, 4.6rem); }
   .invito { font-size: 1.45rem; }
+  .luogo { font-size: 1.9rem; margin-top: -.3rem; }
 }
 </style>
 </head>
@@ -57,9 +59,10 @@ body { background: var(--crema); color: var(--testo); font-family: var(--font-in
 <main class="pagina">
   <div class="foto"><img src="foto.jpg?v=2" alt="Marta e Filippo sotto l'ombrello in spiaggia, con un arcobaleno sul mare" width="1200" height="1499"></div>
   <div class="testo">
-    <p class="invito">Siete invitati al matrimonio di</p>
     <h1 class="nomi">Marta <span class="e">e</span> Filippo</h1>
-    <div class="filo" aria-hidden="true"></div>
+    <p class="invito">vi invitano al loro matrimonio</p>
+    <p class="data">Sabato 18 settembre 2027</p>
+    <p class="luogo">Roma</p>
   </div>
 </main>
 </body>
