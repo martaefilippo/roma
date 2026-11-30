@@ -10,12 +10,16 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yuji+Boku&family=Agbalumo&family=Nunito+Sans:ital,wght@0,400;0,600;0,800;1,400&display=swap">
-<link rel="stylesheet" href="stile.css?v=20261130220214">
+<link rel="stylesheet" href="stile.css?v=20261130220923">
 <style>
 /* Placeholder temporaneo di Roma: è l'intro del sito del Faito, con la palette di Roma (stile.css di sito-roma).
    Unica differenza: l'inquadratura della foto dell'arcobaleno, con la coppia in basso a sinistra. */
 .sez-intro .intro-griglia .foto img { object-position: 22% 72%; }
-@media (max-width: 760px) { .sez-intro .intro-griglia .foto img { object-position: 22% 72%; } }
+/* Su telefono la foto si vede intera, con le sue proporzioni originali (1200 x 1499): niente tagli ai lati, l'arcobaleno resta tutto visibile. */
+@media (max-width: 760px) {
+  .sez-intro .intro-griglia .foto { height: auto; min-height: 0; aspect-ratio: 1200 / 1499; }
+  .sez-intro .intro-griglia .foto img { object-position: center; }
+}
 </style>
 </head>
 <body>
