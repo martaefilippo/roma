@@ -9,61 +9,28 @@
 <meta property="og:image" content="https://martaefilippo.it/foto.jpg?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yuji+Boku&family=Agbalumo&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yuji+Boku&family=Agbalumo&family=Nunito+Sans:ital,wght@0,400;0,600;0,800;1,400&display=swap">
+<link rel="stylesheet" href="stile.css?v=20261130220214">
 <style>
-/* Placeholder temporaneo del sito di Roma.
-   Stessa impaginazione dell'intro del sito del Faito (foto a sinistra, invito a destra),
-   con la palette del save the date di Roma (materiali/palette-roma.css). */
-:root {
-  --blu-cielo: #418ACB;
-  --blu: #2C69A0;
-  --crema: #FBF6EE;
-  --oro: #FEBD59;
-  --pesca: #E29F63;
-  --rosso: #910606;
-  --testo: #2B2420;
-
-  --font-nomi: "Yuji Boku", "Segoe Script", cursive;
-  --font-info: "Agbalumo", "Trebuchet MS", sans-serif;
-  --gl: max(16px, env(safe-area-inset-left, 0px));
-  --gr: max(16px, env(safe-area-inset-right, 0px));
-}
-* { box-sizing: border-box; }
-html, body { margin: 0; }
-body { background: var(--crema); color: var(--testo); font-family: var(--font-info); }
-
-.pagina { display: grid; grid-template-columns: minmax(0, 46%) minmax(0, 1fr); min-height: 100vh; min-height: 100svh; }
-.foto { position: relative; justify-self: end; width: calc(100vh * 0.75); width: calc(100svh * 0.75); max-width: 100%; min-height: 100%; }
-.foto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 22% 72%; display: block; }
-
-.testo { display: grid; align-content: center; justify-items: start; gap: 1.2rem; text-align: left;
-  padding-block: 3rem; padding-left: clamp(2rem, 6vw, 5rem); padding-right: var(--gr); }
-.invito { font-size: clamp(1.5rem, 2.6vw, 2.3rem); color: var(--rosso); line-height: 1.2; margin: 0; }
-.nomi { font-family: var(--font-nomi); font-weight: 400; font-size: clamp(3.4rem, 8.5vw, 8rem); line-height: 1; color: var(--pesca); margin: 0; }
-.nomi .e { color: var(--rosso); font-size: .55em; }
-.data { font-size: clamp(1.05rem, 1.6vw, 1.4rem); letter-spacing: .08em; text-transform: uppercase; color: var(--blu); margin: 0; }
-.luogo { font-size: clamp(1.7rem, 3vw, 2.8rem); color: var(--blu); line-height: 1.1; margin: -.6rem 0 0; }
-
-@media (max-width: 760px) {
-  .pagina { grid-template-columns: 1fr; min-height: 0; }
-  .foto { width: 100%; height: 100vh; height: 100svh; min-height: 0; justify-self: stretch; }
-  .testo { justify-items: center; text-align: center; padding: 2.4rem var(--gr) 3rem var(--gl); gap: .9rem; }
-  .testo > * { max-width: 100%; overflow-wrap: anywhere; }
-  .nomi { font-size: clamp(3rem, 14vw, 4.6rem); }
-  .invito { font-size: 1.45rem; }
-  .luogo { font-size: 1.9rem; margin-top: -.3rem; }
-}
+/* Placeholder temporaneo di Roma: è l'intro del sito del Faito, con la palette di Roma (stile.css di sito-roma).
+   Unica differenza: l'inquadratura della foto dell'arcobaleno, con la coppia in basso a sinistra. */
+.sez-intro .intro-griglia .foto img { object-position: 22% 72%; }
+@media (max-width: 760px) { .sez-intro .intro-griglia .foto img { object-position: 22% 72%; } }
 </style>
 </head>
 <body>
-<main class="pagina">
-  <div class="foto"><img src="foto.jpg?v=2" alt="Marta e Filippo sotto l'ombrello in spiaggia, con un arcobaleno sul mare" width="1200" height="1499"></div>
-  <div class="testo">
-    <h1 class="nomi">Marta <span class="e">e</span> Filippo</h1>
-    <p class="invito">vi invitano al loro matrimonio</p>
-    <p class="data">Sabato 18 settembre 2027</p>
-    <p class="luogo">Roma</p>
+<main>
+<section id="invito" class="banda crema sez-intro">
+  <div class="intro-griglia">
+    <div class="foto verticale"><img src="foto.jpg?v=2" alt="Marta e Filippo sotto l'ombrello in spiaggia, con un arcobaleno sul mare"></div>
+    <div class="intro-testo">
+      <h1 class="nomi" style="font-family:'Yuji Boku', sans-serif">Marta <span class="e">e</span> Filippo</h1>
+      <p class="invito-frase">vi invitano al loro matrimonio</p>
+      <p class="info-riga">Sabato 18 settembre 2027</p>
+      <p class="intro-luogo">Roma</p>
+    </div>
   </div>
+</section>
 </main>
 </body>
 </html>
