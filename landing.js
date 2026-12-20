@@ -75,7 +75,7 @@
     return '<div class="wrap stretto centro"><h2 class="titolo"' + stileTitolo(s) + '>' + h(s.titolo) + '</h2>' +
       '<p class="lead">' + h(s.testo) + '</p>' +
       (s.scadenza ? '<p class="info-riga">entro il ' + h(s.scadenza) + '</p>' : '') +
-      '<div class="pulsanti"><a class="btn giallo" href="' + attr(s.link || 'accedi.html') + '">' + h(s.pulsante || 'Conferma') + '</a></div>' +
+      '<div class="pulsanti"><a class="btn giallo grande" href="' + attr(s.link || 'accedi.html') + '">' + h(s.pulsante || 'Conferma') + '</a></div>' +
       (s.prenotazioni_testo ? '<h3 style="margin-top:1rem">' + h(s.prenotazioni_titolo) + '</h3><p class="lead tenue">' + h(s.prenotazioni_testo) + '</p>' : '') +
       '</div>';
   };
@@ -144,7 +144,7 @@
     });
   }
 
-  fetch('contenuti.json?v=20261220104928', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (cfg) {
+  fetch('contenuti.json?v=20261220105448', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (cfg) {
     app.innerHTML = header(cfg) + '<main>' + cfg.sezioni.map(function (s) {
       var fn = tipi[s.tipo]; if (!fn) return '';
       return bandaApri(s, cfg) + fn(s, cfg) + '</section>';

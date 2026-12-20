@@ -247,3 +247,6 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 
 /* senza pulsante mappa la fascia sotto la foto non occupa spazio */
 .loc-btn-tel:empty, .loc-btn-pc:empty { display: none; }
+
+/* pulsante grande ("Vai alla conferma") */
+.btn.grande { font-size: clamp(1.15rem, 2.2vw, 1.4rem); padding: 1.05rem 2.6rem; }
