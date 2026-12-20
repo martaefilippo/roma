@@ -244,3 +244,6 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
   .timeline li.con-mappa { grid-template-columns: 1fr auto; row-gap: .15rem; }
   .timeline li.con-mappa time { grid-column: 1 / -1; }
 }
+
+/* senza pulsante mappa la fascia sotto la foto non occupa spazio */
+.loc-btn-tel:empty, .loc-btn-pc:empty { display: none; }
