@@ -91,10 +91,14 @@
       "menu": "Regalo",
       "sfondo": "azzurro",
       "titolo": "Regalo",
-      "testo": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.",
+      "testo": "Il regalo più bello sarà avervi con noi sul Faito, un posto per noi significativo e speciale! Se però vorrete aggiungerne un altro lo utilizzeremo per ammirare il foliage del prossimo autunno in Giappone tra taniche di ramen e taglienti katane, un viaggio che sogniamo da tempo. Inoltre, parte di ciò che riceveremo andrà a Medici Senza Frontiere.",
       "intestatario": "Filippo Russomando & Marta Giannetti",
       "iban": "IT89 T036 6901 6008 1788 6466 950",
       "link": [
+        {
+          "etichetta": "Giappone",
+          "url": "assets/giappone.jpg"
+        },
         {
           "etichetta": "Medici Senza Frontiere",
           "url": "https://www.medicisenzafrontiere.it/chi-siamo/"
