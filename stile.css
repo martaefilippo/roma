@@ -231,3 +231,8 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
   .loc-foto img { aspect-ratio: 2 / 1; object-fit: cover; object-position: center; }
   .loc-credito { font-size: .6rem; right: .4rem; bottom: .25rem; }
 }
+
+/* Location di Roma senza scritte sulla foto: niente velo scuro, pulsante sotto la foto anche su PC */
+.loc-foto::after { display: none; }
+.loc-btn-pc { display: none; }
+.loc-btn-tel { display: flex; justify-content: center; padding: 1.4rem var(--gr) 1.8rem var(--gl); }
