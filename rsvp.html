@@ -6,7 +6,7 @@
 <title>Le tue risposte · Marta e Filippo</title>
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yuji+Boku&family=Agbalumo&family=Nunito+Sans:ital,wght@0,400;0,600;0,800;1,400&display=swap">
-<link rel="stylesheet" href="stile.css?v=20261220111341">
+<link rel="stylesheet" href="stile.css?v=20261220111629">
 </head>
 <body>
 <header class="topbar"><a class="marchio" href="index.html">Marta <span>e</span> Filippo</a><nav class="nav"><a href="accedi.html">Cambia persona</a><a href="index.html">Torna al sito</a></nav></header>
@@ -17,8 +17,8 @@
 </main>
 <footer class="piede"><p class="nomi">Marta <span class="e">e</span> Filippo</p><p>18 settembre 2027 · Roma</p></footer>
 
-<script src="config.js?v=20261220111341"></script>
-<script src="comune.js?v=20261220111341"></script>
+<script src="config.js?v=20261220111629"></script>
+<script src="comune.js?v=20261220111629"></script>
 <script>
 (function () {
   var C = window.Comune, esc = C.esc;
@@ -50,18 +50,16 @@
     radio('conferma', ['Sì, ci sarò', 'Purtroppo no'], r.conferma === 'No' ? 'Purtroppo no' : (r.conferma ? 'Sì, ci sarò' : ''), true) + '</fieldset></div>');
 
   blocchi.push('<div class="blocco" data-se="si"><h3>Come ti raggiungiamo</h3>' +
-    '<div class="campo"><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email" value="' + esc(r.email || '') + '"><p class="aiuto">Per eventuali comunicazioni prima del matrimonio.</p></div>' +
-    '<div class="campo"><label for="telefono">Telefono</label><input id="telefono" name="telefono" type="tel" required autocomplete="tel" value="' + esc(r.telefono || '') + '"></div></div>');
+    '<div class="campo"><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email" value="' + esc(r.email || '') + '"><p class="aiuto">Per eventuali comunicazioni prima del matrimonio.</p></div></div>');
 
-  // a Roma non c'è la navetta: nessuna domanda
+  // Roma: solo conferma, email e allergie (nome e cognome arrivano dalla pagina di accesso)
   blocchi.push('<div class="blocco" data-se="si"><h3>A tavola</h3>' +
     '<div class="campo"><label for="allergie">Allergie, intolleranze o menù particolari</label><input id="allergie" name="allergie" type="text" value="' + esc(r.allergie || '') + '" placeholder="Es. vegetariano, senza glutine"><p class="aiuto">Lascia vuoto se nessuna.</p></div></div>');
 
-  blocchi.push('<div class="blocco"><h3>Un messaggio per noi</h3>' +
-    '<div class="campo"><label for="messaggio">Facoltativo</label><textarea id="messaggio" name="messaggio" rows="3">' + esc(r.messaggio || '') + '</textarea></div></div>');
 
   app.innerHTML = '<p class="etichetta centro">Conferma la tua presenza</p>' +
     '<h2 class="saluto centro">Ciao ' + esc(p.nome) + '!</h2>' +
+    '<p class="tenue centro">Stai rispondendo come <b>' + esc(p.nome + ' ' + p.cognome) + '</b></p>' +
     '<div class="intro-questionario">' + saluto() + '</div>' +
     (r.conferma ? '<p class="avviso">Hai già risposto: qui trovi le tue risposte, puoi modificarle e inviare di nuovo.</p>' : '') +
     '<form class="modulo" id="formRsvp" novalidate>' + blocchi.join('') +
@@ -94,13 +92,11 @@
     var c = form.querySelector('input[name="conferma"]:checked');
     if (!c) { mostra('Dicci se parteciperai.', 'errore'); return; }
     var viene = c.value.indexOf('Sì') === 0;
-    var ris = { conferma: viene ? 'Sì' : 'No', messaggio: form.messaggio.value.trim() };
+    var ris = { conferma: viene ? 'Sì' : 'No' };
     if (viene) {
       if (!form.email.value.trim() || !form.email.checkValidity()) { mostra('Serve un indirizzo email valido.', 'errore'); return; }
-      if (!form.telefono.value.trim()) { mostra('Serve un numero di telefono.', 'errore'); return; }
-      ris.email = form.email.value.trim(); ris.telefono = form.telefono.value.trim();
+      ris.email = form.email.value.trim();
       ris.allergie = form.allergie.value.trim();
-      var nav = form.querySelector('input[name="navetta"]:checked'); ris.navetta = nav ? nav.value : '';
     }
     invia.disabled = true; invia.textContent = 'Invio…';
     C.api('salva', { token: p.token, nome: p.nome, cognome: p.cognome, risposte: ris }).then(function (resp) {
