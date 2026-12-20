@@ -59,10 +59,13 @@
 
   tipi.programma = function (s) {
     return '<div class="wrap stretto"><h2 class="titolo"' + stileTitolo(s) + '>' + h(s.titolo) + '</h2>' +
-      (s.testo ? '<p class="lead centro">' + h(s.testo) + '</p>' : '') +
+      // testo: una frase o una lista di frasi (un paragrafo ciascuna)
+      (s.testo ? [].concat(s.testo).map(function (t) { return '<p class="lead centro">' + h(t) + '</p>'; }).join('') : '') +
       (s.mappa_url ? '<div class="pulsanti"><a class="btn giallo" href="' + attr(s.mappa_url) + '" target="_blank" rel="noopener">' + h(s.pulsante || 'Apri in Google Maps') + '</a></div>' : '') +
       '<ol class="timeline">' + (s.voci || []).map(function (v) {
-        return '<li><time>' + h(v.ora) + '</time><div><b>' + h(v.titolo) + '</b>' + (v.testo ? '<p>' + h(v.testo) + '</p>' : '') + '</div></li>';
+        // ogni voce può avere il suo pulsante mappa: "mappa_url", "pulsante", "colore" (giallo o rosso)
+        var mappa = v.mappa_url ? '<a class="btn piccolo' + (v.colore === 'giallo' ? ' giallo' : '') + '" href="' + attr(v.mappa_url) + '" target="_blank" rel="noopener">' + h(v.pulsante || 'Maps') + '</a>' : '';
+        return '<li' + (mappa ? ' class="con-mappa"' : '') + '><time>' + h(v.ora) + '</time><div><b>' + h(v.titolo) + '</b>' + (v.testo ? '<p>' + h(v.testo) + '</p>' : '') + '</div>' + mappa + '</li>';
       }).join('') + '</ol>' +
       (s.consigli && s.consigli.length ? '<div class="consigli"><h3>' + h(s.consigli_titolo || 'Consigli') + '</h3><ul>' + s.consigli.map(function (c) { return '<li>' + h(c) + '</li>'; }).join('') + '</ul></div>' : '') +
       '</div>';
@@ -141,7 +144,7 @@
     });
   }
 
-  fetch('contenuti.json?v=20261220104241', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (cfg) {
+  fetch('contenuti.json?v=20261220104709', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (cfg) {
     app.innerHTML = header(cfg) + '<main>' + cfg.sezioni.map(function (s) {
       var fn = tipi[s.tipo]; if (!fn) return '';
       return bandaApri(s, cfg) + fn(s, cfg) + '</section>';

@@ -47,34 +47,30 @@
       "titolo": "Programma del matrimonio",
       "voci": [
         {
-          "ora": "00:00 – 00:00",
-          "titolo": "Lorem ipsum",
-          "testo": ""
+          "ora": "16:00 – 17:00",
+          "titolo": "Cerimonia",
+          "testo": "",
+          "mappa_url": "https://www.google.it/maps/place/Complesso+Vignola+Mattei/@41.882247,12.4936931,17z/data=!4m6!3m5!1s0x132f61cf34ed1627:0x29c7b0da668884cd!8m2!3d41.882247!4d12.4936931",
+          "pulsante": "Maps",
+          "colore": "giallo"
         },
         {
-          "ora": "00:00 – 00:00",
-          "titolo": "Dolor sit amet",
-          "testo": ""
-        },
-        {
-          "ora": "00:00 – 00:00",
-          "titolo": "Consectetur",
-          "testo": ""
-        },
-        {
-          "ora": "00:00 – 00:00",
-          "titolo": "Adipiscing elit",
-          "testo": ""
+          "ora": "17:30 – 23:00",
+          "titolo": "Ricevimento",
+          "testo": "",
+          "mappa_url": "https://www.google.com/maps/place/ARPJTETTO+ETS/@41.858508,12.4614867,705m/data=!3m2!1e3!4b1!4m6!3m5!1s0x13258a96e64f07bb:0x50b6f1b2d2027889!8m2!3d41.858508!4d12.464067!16s%2Fg%2F12cpd_jsz",
+          "pulsante": "Maps",
+          "colore": "rosso"
         }
       ],
       "consigli_titolo": "Consigli per la cerimonia",
-      "consigli": [
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-        "Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      "consigli": [],
+      "testo": [
+        "La cerimonia si terrà presso il Complesso Vignola Mattei, in via di Valle delle Camene 2.",
+        "Il ricevimento si svolgerà nella sede della onlus ARPJ Tetto, Lungotevere Dante 5."
       ],
-      "testo": "La cerimonia si terrà presso il Complesso Vignola Mattei, in via di Valle delle Camene 2.",
-      "pulsante": "Apri in Google Maps",
-      "mappa_url": "https://www.google.it/maps/place/Complesso+Vignola+Mattei/@41.882247,12.4936931,17z/data=!4m6!3m5!1s0x132f61cf34ed1627:0x29c7b0da668884cd!8m2!3d41.882247!4d12.4936931"
+      "pulsante": "",
+      "mappa_url": ""
     },
     {
       "id": "rsvp",

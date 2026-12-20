@@ -236,3 +236,11 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .loc-foto::after { display: none; }
 .loc-btn-pc { display: none; }
 .loc-btn-tel { display: flex; justify-content: center; padding: 1.4rem var(--gr) 1.8rem var(--gl); }
+
+/* Programma di Roma: pulsante mappa piccolo in fondo a ogni voce della scaletta */
+.btn.piccolo { padding: .4rem 1rem; font-size: .8rem; }
+.timeline li.con-mappa { grid-template-columns: 8.5rem 1fr auto; }
+@media (max-width: 760px) {
+  .timeline li.con-mappa { grid-template-columns: 1fr auto; row-gap: .15rem; }
+  .timeline li.con-mappa time { grid-column: 1 / -1; }
+}
