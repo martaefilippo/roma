@@ -111,9 +111,9 @@
       "menu": "",
       "sfondo": "crema",
       "font_titolo": "Yuji Boku",
-      "foto": "",
-      "foto_alt": "Marta e Filippo",
-      "foto_orientamento": "verticale",
+      "foto": "assets/foto-saluto.jpg",
+      "foto_alt": "Marta e Filippo seduti su un pontile sul lago, al tramonto",
+      "foto_orientamento": "orizzontale",
       "titolo": "A presto",
       "testo": "Vi vogliamo bene!!"
     }
