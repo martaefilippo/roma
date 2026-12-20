@@ -213,3 +213,11 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 @media (max-width: 760px) {
   #nl-badge-frame { top: 10px !important; bottom: auto !important; right: 10px !important; transform: scale(.85) !important; transform-origin: top right !important; }
 }
+
+/* Foto dell'intro di Roma (arcobaleno): su PC inquadratura con la coppia in basso a sinistra;
+   su telefono la foto si vede intera, con le sue proporzioni originali (1200 x 1499). */
+.sez-intro .intro-griglia .foto img { object-position: 22% 72%; }
+@media (max-width: 760px) {
+  .sez-intro .intro-griglia .foto { height: auto; min-height: 0; aspect-ratio: 1200 / 1499; }
+  .sez-intro .intro-griglia .foto img { object-position: center; }
+}

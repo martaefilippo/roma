@@ -1,0 +1,103 @@
+{
+  "_istruzioni": "Contenuti della landing page. Le sezioni compaiono nell'ordine di questa lista. Il lorem ipsum è testo provvisorio da sostituire. Ogni sezione può avere 'font_titolo' (Agbalumo, Yuji Boku, Nunito Sans) e 'sfondo' (crema, azzurro, cielo, notte, foto). Una foto vuota mostra il riquadro 'foto da inserire'.",
+  "evento": {
+    "sposa": "Marta",
+    "sposo": "Filippo",
+    "data": "2027-09-18",
+    "ora": "12:00",
+    "data_estesa": "Sabato 18 settembre 2027",
+    "luogo_breve": "Roma",
+    "menu": false,
+    "titolo_pagina": "Marta e Filippo",
+    "dominio": "martaefilippo.it"
+  },
+  "sezioni": [
+    {
+      "id": "invito",
+      "tipo": "intro",
+      "menu": "",
+      "sfondo": "crema",
+      "font_titolo": "Yuji Boku",
+      "foto": "assets/foto-1.jpg",
+      "foto_alt": "Marta e Filippo sotto l'ombrello in spiaggia, con un arcobaleno sul mare",
+      "foto_orientamento": "verticale",
+      "frase": "vi invitano al loro matrimonio",
+      "testo": "",
+      "countdown": false
+    },
+    {
+      "id": "location",
+      "tipo": "location",
+      "menu": "Location",
+      "sfondo": "crema",
+      "foto": "",
+      "foto_alt": "Roma",
+      "titolo": "Lorem ipsum",
+      "sottotitolo": "dolor sit amet, Roma",
+      "pulsante": "Apri in Google Maps",
+      "mappa_url": "https://www.google.com/maps/search/?api=1&query=Roma"
+    },
+    {
+      "id": "programma",
+      "tipo": "programma",
+      "menu": "Programma",
+      "sfondo": "crema",
+      "titolo": "Programma del matrimonio",
+      "voci": [
+        { "ora": "00:00 – 00:00", "titolo": "Lorem ipsum", "testo": "" },
+        { "ora": "00:00 – 00:00", "titolo": "Dolor sit amet", "testo": "" },
+        { "ora": "00:00 – 00:00", "titolo": "Consectetur", "testo": "" },
+        { "ora": "00:00 – 00:00", "titolo": "Adipiscing elit", "testo": "" }
+      ],
+      "consigli_titolo": "Consigli per la cerimonia",
+      "consigli": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        "Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      ],
+      "testo": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.",
+      "pulsante": "Apri in Google Maps",
+      "mappa_url": "https://www.google.com/maps/search/?api=1&query=Roma"
+    },
+    {
+      "id": "rsvp",
+      "tipo": "rsvp",
+      "menu": "Conferma",
+      "sfondo": "cielo",
+      "titolo": "Conferma la tua presenza",
+      "testo": "Inserisci nome e cognome: troverai un piccolo questionario per confermare la tua presenza a Roma!",
+      "scadenza": "lorem ipsum 2027",
+      "pulsante": "Vai alla conferma",
+      "link": "accedi.html",
+      "prenotazioni_titolo": "",
+      "prenotazioni_testo": ""
+    },
+    {
+      "id": "regalo",
+      "tipo": "regalo",
+      "menu": "Regalo",
+      "sfondo": "azzurro",
+      "titolo": "Regalo",
+      "testo": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.",
+      "intestatario": "Filippo Russomando & Marta Giannetti",
+      "iban": "IT89 T036 6901 6008 1788 6466 950",
+      "link": [
+        { "etichetta": "Medici Senza Frontiere", "url": "https://www.medicisenzafrontiere.it/chi-siamo/" }
+      ]
+    },
+    {
+      "id": "saluto",
+      "tipo": "saluto",
+      "menu": "",
+      "sfondo": "crema",
+      "font_titolo": "Yuji Boku",
+      "foto": "",
+      "foto_alt": "Marta e Filippo",
+      "foto_orientamento": "verticale",
+      "titolo": "A presto",
+      "testo": "Vi vogliamo bene!!"
+    }
+  ],
+  "piede": {
+    "testo": "18 settembre 2027 · Roma"
+  }
+}
