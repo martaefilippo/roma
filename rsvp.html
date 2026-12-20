@@ -6,7 +6,7 @@
 <title>Le tue risposte · Marta e Filippo</title>
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yuji+Boku&family=Agbalumo&family=Nunito+Sans:ital,wght@0,400;0,600;0,800;1,400&display=swap">
-<link rel="stylesheet" href="stile.css?v=20261220101452">
+<link rel="stylesheet" href="stile.css?v=20261220102647">
 </head>
 <body>
 <header class="topbar"><a class="marchio" href="index.html">Marta <span>e</span> Filippo</a><nav class="nav"><a href="accedi.html">Cambia persona</a><a href="index.html">Torna al sito</a></nav></header>
@@ -17,8 +17,8 @@
 </main>
 <footer class="piede"><p class="nomi">Marta <span class="e">e</span> Filippo</p><p>18 settembre 2027 · Roma</p></footer>
 
-<script src="config.js?v=20261220101452"></script>
-<script src="comune.js?v=20261220101452"></script>
+<script src="config.js?v=20261220102647"></script>
+<script src="comune.js?v=20261220102647"></script>
 <script>
 (function () {
   var C = window.Comune, esc = C.esc;
@@ -36,11 +36,6 @@
     }
     return t;
   }
-  // la navetta di Roma è decisa da una colonna sua, "Navetta Roma" (SI/NO): la colonna "Navetta" è quella del Faito
-  var navettaRoma = (function () {
-    var v = C.normalizza((p.colonne || {})['Navetta Roma'] || '');
-    return v === 'si' || v === 'yes' || v === 'x' || v === '1' || v === 'true';
-  })();
   function radio(nome, opzioni, valore, obbl) {
     return '<div class="scelte">' + opzioni.map(function (o, i) {
       return '<label><input type="radio" name="' + nome + '" value="' + esc(o) + '"' + (valore === o ? ' checked' : '') + (obbl && i === 0 ? ' required' : '') + '> ' + esc(o) + '</label>';
@@ -58,11 +53,7 @@
     '<div class="campo"><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email" value="' + esc(r.email || '') + '"><p class="aiuto">Per eventuali comunicazioni prima del matrimonio.</p></div>' +
     '<div class="campo"><label for="telefono">Telefono</label><input id="telefono" name="telefono" type="tel" required autocomplete="tel" value="' + esc(r.telefono || '') + '"></div></div>');
 
-  if (navettaRoma) {
-    blocchi.push('<div class="blocco" data-se="si"><h3>La navetta</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>' +
-      '<fieldset class="campo"><legend>Vuoi usare la navetta?</legend>' + radio('navetta', ['Sì', 'No'], r.navetta || '', false) + '</fieldset></div>');
-  }
-
+  // a Roma non c'è la navetta: nessuna domanda
   blocchi.push('<div class="blocco" data-se="si"><h3>A tavola</h3>' +
     '<div class="campo"><label for="allergie">Allergie, intolleranze o menù particolari</label><input id="allergie" name="allergie" type="text" value="' + esc(r.allergie || '') + '" placeholder="Es. vegetariano, senza glutine"><p class="aiuto">Lascia vuoto se nessuna.</p></div></div>');
 

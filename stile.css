@@ -221,3 +221,14 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
   .sez-intro .intro-griglia .foto { height: auto; min-height: 0; aspect-ratio: 1200 / 1499; }
   .sez-intro .intro-griglia .foto img { object-position: center; }
 }
+
+/* Location di Roma: mappa Google ferma al posto della foto (non si trascina: il pulsante apre Google Maps) */
+.loc-mappa { position: relative; overflow: hidden; width: 100%; aspect-ratio: 3 / 1; min-height: 330px; }
+/* La sede è sempre al centro della mappa. La mappa è più alta del riquadro e spostata in su: il cartellino di Google
+   (in alto a sinistra) resta fuori, le diciture di Google in basso restano visibili, e la sede sale sopra il titolo
+   (di metà dello spostamento: 130 px su PC, 80 px su telefono). */
+.loc-mappa iframe { position: absolute; top: -260px; left: 0; width: 100%; height: calc(100% + 260px); border: 0; display: block; pointer-events: none; }
+@media (max-width: 760px) {
+  .loc-mappa { aspect-ratio: 4 / 3; min-height: 0; }
+  .loc-mappa iframe { top: -160px; height: calc(100% + 160px); }
+}
