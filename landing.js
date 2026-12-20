@@ -48,7 +48,9 @@
     var img = s.mappa_embed
       ? '<div class="loc-mappa"><iframe src="' + attr(s.mappa_embed) + '" title="' + attr(s.foto_alt) + '" loading="lazy" referrerpolicy="no-referrer-when-downgrade" tabindex="-1"></iframe></div>'
       : (s.foto ? '<img src="' + attr(s.foto) + '" alt="' + attr(s.foto_alt) + '">' : '<div class="loc-vuota">foto da inserire</div>');
-    return '<div class="loc-foto">' + img +
+    // credito della foto (obbligatorio per le foto con licenza Creative Commons)
+    var credito = s.foto_credito ? '<p class="loc-credito">' + (s.foto_credito_url ? '<a href="' + attr(s.foto_credito_url) + '" target="_blank" rel="noopener">' + h(s.foto_credito) + '</a>' : h(s.foto_credito)) + '</p>' : '';
+    return '<div class="loc-foto">' + img + credito +
       '<div class="loc-testo">' + (s.titolo ? '<h2' + stileTitolo(s) + '>' + h(s.titolo) + '</h2>' : '') +
       (s.sottotitolo ? '<p>' + h(s.sottotitolo) + '</p>' : '') +
       '<div class="loc-btn-pc">' + btn + '</div></div></div>' +
@@ -139,7 +141,7 @@
     });
   }
 
-  fetch('contenuti.json?v=20261220102647', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (cfg) {
+  fetch('contenuti.json?v=20261220103953', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (cfg) {
     app.innerHTML = header(cfg) + '<main>' + cfg.sezioni.map(function (s) {
       var fn = tipi[s.tipo]; if (!fn) return '';
       return bandaApri(s, cfg) + fn(s, cfg) + '</section>';

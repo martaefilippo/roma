@@ -222,13 +222,12 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
   .sez-intro .intro-griglia .foto img { object-position: center; }
 }
 
-/* Location di Roma: mappa Google ferma al posto della foto (non si trascina: il pulsante apre Google Maps) */
-.loc-mappa { position: relative; overflow: hidden; width: 100%; aspect-ratio: 3 / 1; min-height: 330px; }
-/* La sede è sempre al centro della mappa. La mappa è più alta del riquadro e spostata in su: il cartellino di Google
-   (in alto a sinistra) resta fuori, le diciture di Google in basso restano visibili, e la sede sale sopra il titolo
-   (di metà dello spostamento: 130 px su PC, 80 px su telefono). */
-.loc-mappa iframe { position: absolute; top: -260px; left: 0; width: 100%; height: calc(100% + 260px); border: 0; display: block; pointer-events: none; }
+/* Location di Roma: panorama delle Terme di Caracalla, con il credito della foto in basso a destra */
+.loc-credito { position: absolute; right: .6rem; bottom: .4rem; z-index: 2; margin: 0; font-family: var(--font-testo, sans-serif); font-size: .7rem; color: rgba(255,255,255,.85); text-shadow: 0 1px 4px rgba(0,0,0,.6); }
+.loc-credito a { color: inherit; text-decoration: none; }
+.loc-credito a:hover { text-decoration: underline; }
+/* su telefono il panorama (quasi 4:1) sarebbe troppo basso per il titolo: lo tagliamo ai lati in 2:1 */
 @media (max-width: 760px) {
-  .loc-mappa { aspect-ratio: 4 / 3; min-height: 0; }
-  .loc-mappa iframe { top: -160px; height: calc(100% + 160px); }
+  .loc-foto img { aspect-ratio: 2 / 1; object-fit: cover; object-position: center; }
+  .loc-credito { font-size: .6rem; right: .4rem; bottom: .25rem; }
 }
